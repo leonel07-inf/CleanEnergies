@@ -1,9 +1,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.CleanEnergies" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <!-- Tema actual de la aplicación, sin barra -->
+    <style name="Base.Theme.CleanEnergies"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
     </style>
 
-    <style name="Theme.CleanEnergies" parent="Base.Theme.CleanEnergies" />
+    <style name="Theme.CleanEnergies"
+        parent="Base.Theme.CleanEnergies" />
+
+    <!-- Tema con barra para CleanLanding -->
+    <style name="Theme.CleanLanding"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar" />
+
 </resources>
